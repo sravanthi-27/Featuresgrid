@@ -20,7 +20,7 @@ const FeaturesGrid = () => {
         <div className="w-screen min-h-[824px] bg-[#101010] flex justify-center">
           
           {/* Content container with proper spacing from edges */}
-          <div className="w-full min-h-[824px] pt-[71px] px-[35px] pb-[85px]">
+          <div className="w-full min-h-[824px] pt-[71px] 2xl:pl-[35px] 2xl:pr-[55px] xl:px-[35px] pb-[85px]">
             
             {/* Dark gray inner container with proper margin from background */}
             <div className="flex flex-col gap-[30px] p-[30px] rounded-[26px] bg-[#101010] w-full">
